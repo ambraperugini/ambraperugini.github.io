@@ -5,7 +5,7 @@
 <!-- Self-contained Rangers: include this file after the home page body and copy
      img/power-rangers/ + img/psicostat.png, keeping their relative paths.
      The six-frame hover sequence is in img/power-rangers/moves-power-lilac.webp
-     (one row per Ranger: black, purple, lilac, red, green).
+     (one row per Ranger: black, purple, red, green, lilac).
      Set data-move on each figurina-wrap: leap, twirl, twirl-lilac, strike or kick. -->
 <!-- CSS STYLE -->
 
@@ -78,15 +78,15 @@
     top: calc(var(--figurina-size) * -.2);
   }
   /* one row of moves-power-lilac.webp per Ranger:
-     black, purple, lilac, red, green */
+     black, purple, red, green, lilac */
   .figurina-wrap[data-move="twirl"] { --ranger-row: 25%; }
-  .figurina-wrap[data-move="twirl-lilac"] { --ranger-row: 50%; }
-  .figurina-wrap[data-move="strike"] { --ranger-row: 75%; }
-  .figurina-wrap[data-move="kick"] { --ranger-row: 100%; }
+  .figurina-wrap[data-move="strike"] { --ranger-row: 50%; }
+  .figurina-wrap[data-move="kick"] { --ranger-row: 75%; }
+  .figurina-wrap[data-move="twirl-lilac"] { --ranger-row: 100%; }
 
   @media (prefers-reduced-motion: no-preference) {
     .figurina-wrap[data-move].ranger-ready:is(:hover, :focus-within) .figurina {
-      background-image: url('img/power-rangers/moves-power-lilac.webp');
+      background-image: url('img/power-rangers/moves-power-lilac.webp?v=3');
       background-size: 600% 500%;
       background-position: 0% var(--ranger-row);
       transform-origin: 50% 65.806452%;
@@ -429,7 +429,7 @@ body.modal-open {
 <script>
   // Keep the original PNG visible until the entire sprite sheet is available.
   (function () {
-    const sources = ['img/power-rangers/moves-power-lilac.webp'];
+    const sources = ['img/power-rangers/moves-power-lilac.webp?v=3']; // bump ?v= when the image changes
     let loaded = 0;
     sources.forEach(function (src) {
       const sheet = new Image();
