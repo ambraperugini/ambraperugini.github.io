@@ -1,10 +1,33 @@
 ---
-title: "Webpage"
+# pagetitle = the text shown in the browser tab.
+# The name itself is written below, at the top of the text, so that it sits
+# next to the photo instead of underneath it.
+pagetitle: "Ambra Perugini"
+image: img/Ambra_Picture.jpg
+image-alt: "Ambra Perugini"
+toc: false
+
+about:
+  id: hero-heading
+  template: trestles       # photo on the left, name + text on the right
+  image-shape: rounded     # rounded | round | rectangle
+  image-width: 19em        # size of the photo: bigger = taller left column
+  # The GitHub / GitLab / ResearchGate / OSF symbols now live in the top bar
+  # (see the "right:" list in _quarto.yml), so they are not repeated here.
+
 format:
   html:
-    toc: true
+    include-after-body: footer.html   # the Power Rangers row
+engine: knitr
+
 ---
 
+::: {#hero-heading}
+## Ambra Perugini
 
+I am a third-year **Ph.D. student** in Psychological Sciences at the University of **Padova**, Italy, supervised by Prof. Massimiliano Pastore.
 
-This is a webpage
+My research focuses on **effect sizes**, **design analysis** and **meta-research**. In particular, I study the relation between sample size and critical values, to give researchers practical tools and clear benchmarks for planning their studies. I also work on the **overlapping index** and on best practices for handling skewed psychological data, mostly in **R**, within both the Frequentist and the Bayesian framework.
+
+I am a Core Team member of [Psicostat](https://psicostat.dpss.psy.unipd.it/){target="_blank"}, an interdisciplinary research group working at the intersection of **psychology** and **statistics**, and a member of the [Memory and Learning Lab](https://memoryandlearninglab.dpg.unipd.it){target="_blank"}.
+:::

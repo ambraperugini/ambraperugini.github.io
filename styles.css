@@ -1,0 +1,378 @@
+/* =========================================================
+   styles.css — layout and small visual details
+
+   Where things live:
+   - _brand.yml  -> colours and fonts
+   - _quarto.yml -> menu, pages, general options
+   - styles.css  -> this file
+
+   Sections:
+   1. Settings (change these first)
+   2. Text and links
+   3. Top bar (navbar)
+   4. Home page
+   5. Power Rangers (footer.html)
+   6. CV page
+   ========================================================= */
+
+
+/* ---------- 1. Settings ---------- */
+/* Variables: define a value once, use it everywhere with var(--name) */
+:root{
+  --accent: #bbb0d2;                     /* same lilac as _brand.yml */
+  --accent-soft: rgba(187, 176, 210, 0.45); /* light version, for lines/borders */
+  --muted: #6c757d;                     /* grey for secondary text */
+
+  /* logo shapes used in the top bar (see section 3) */
+  --icon-orcid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947 0 .525-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 3.588-1.444 3.588-3.722 0-2.016-.984-3.722-3.588-3.722h-2.297z'/%3E%3C/svg%3E");
+}
+
+
+/* ---------- 2. Text and links ---------- */
+/* Links: a thin, light underline that becomes solid on hover */
+a{
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--accent-soft);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.15s ease;
+}
+
+a:hover{
+  text-decoration-color: currentColor;
+}
+
+strong, b{ font-weight: 600; }
+
+
+/* ---------- 3. Top bar (navbar) ---------- */
+/* The bar colour is set in _brand.yml (navbar-bg) */
+.navbar .nav-link{
+  font-weight: 500;
+  padding: 0.4rem 0.75rem !important;
+  border-bottom: 2px solid transparent;
+  opacity: 0.85;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus{
+  opacity: 1;
+}
+
+/* The page you are on gets a thin white line under it */
+.navbar .nav-link.active{
+  opacity: 1;
+  border-bottom-color: #ffffff;
+}
+
+/* The symbols on the right (GitHub, GitLab, ...): a bit bigger, and no white
+   line on hover - they are external links, not pages of this site */
+.navbar .navbar-nav.ms-auto .nav-link{
+  font-size: 1.15rem;
+  padding: 0.4rem 0.45rem !important;
+  border-bottom-color: transparent !important;
+}
+
+.navbar .navbar-nav .nav-link .bi{
+  vertical-align: -0.1em;
+}
+
+/* ORCID has no symbol in the icon set Quarto uses, so we draw the real logo
+   here. The shape is the official ORCID mark (Simple Icons, CC0); it is used
+   as a "mask", which means it always takes the colour of the text around it. */
+.navbar .nav-link[href*="orcid.org"] .bi::before{
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  -webkit-mask: var(--icon-orcid) center / contain no-repeat;
+  mask: var(--icon-orcid) center / contain no-repeat;
+}
+
+/* In the phone menu, keep the symbols on one row instead of a long column */
+@media (max-width: 991.98px){
+  .navbar .navbar-nav.ms-auto{
+    flex-direction: row;
+    gap: 0.4rem;
+    padding: 0.5rem 0 0.25rem;
+  }
+}
+
+
+/* ---------- 4. Home page ---------- */
+/* Quarto's "trestles" layout: left column = photo,
+   right column = name + your text.
+   The size of the photo is set in index.qmd (image-width).
+   The social symbols are in the top bar now (see _quarto.yml). */
+
+/* The two columns start at the same height, so the top of the photo lines up
+   with the name */
+div.quarto-about-trestles{
+  align-items: flex-start;
+  gap: 2.5rem;
+}
+
+/* --- left column: the photo --- */
+/* align-self: stretch + height:100% make the photo exactly as tall as the
+   text next to it, at any window size, so the two columns always match */
+.quarto-about-trestles .about-entity{
+  padding: 0;
+  align-self: stretch;
+}
+
+/* (the long selector is needed to override Quarto's own spacing) */
+div.quarto-about-trestles .about-entity .about-image{
+  height: 100%;
+  min-height: 20rem;           /* never shorter than this */
+  aspect-ratio: auto;
+  object-fit: cover;           /* fills the frame without squashing the photo */
+  object-position: 35% 45%;    /* which part of the photo to show (x y) */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+  margin-bottom: 0;
+}
+
+/* Quarto leaves an empty title box under the photo: remove it */
+.quarto-about-trestles .about-entity #title-block-header{
+  display: none;
+}
+
+/* --- right column: name + text --- */
+/* align-self: stretch makes the thin dividing line run the whole height
+   of the block instead of floating in the middle */
+.quarto-about-trestles .about-contents{
+  align-self: stretch;
+  padding-top: 0;
+}
+
+/* The name. To change the wording, edit the line "## Ambra Perugini"
+   at the top of index.qmd */
+.quarto-about-trestles .about-contents h1,
+.quarto-about-trestles .about-contents h2{
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;         /* gap between the name and the text below */
+  border: none;
+}
+
+/* the paragraph right under the name must not add space of its own */
+.quarto-about-trestles .about-contents h1 + p,
+.quarto-about-trestles .about-contents h2 + p{
+  margin-top: 0;
+}
+
+.quarto-about-trestles .about-contents > *:first-child > *:first-child,
+.quarto-about-trestles .about-contents > *:first-child{
+  margin-top: 0;
+}
+
+.quarto-about-trestles .about-contents p{
+  margin-bottom: 1rem;
+}
+
+.quarto-about-trestles .about-contents p:last-child{
+  margin-bottom: 0;
+}
+
+/* On a phone the two columns become one: photo, then name and text.
+   The photo goes back to its portrait shape (there is nothing to match
+   its height to any more) */
+@media (max-width: 991.98px){
+  div.quarto-about-trestles{
+    align-items: center;
+    gap: 0;
+  }
+
+  .quarto-about-trestles .about-entity{
+    align-self: center;
+  }
+
+  div.quarto-about-trestles .about-entity .about-image{
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 5;
+    max-width: 16em;           /* keeps a margin at the sides of the screen */
+  }
+
+  .quarto-about-trestles .about-contents{
+    align-self: auto;
+    margin-top: 1.5rem;
+  }
+}
+
+
+/* ---------- 5. Power Rangers (footer.html) ---------- */
+.rangers{
+  display: flex;
+  justify-content: center;
+  gap: 18px;                   /* space between Rangers */
+  margin-top: 2.5rem;
+  padding: 2.5rem 0 1.5rem;
+  border-top: 1px solid #eeeeee;
+}
+
+.figurina-wrap{
+  --figurina-size: 50px;       /* size of each Ranger */
+  --glow-radius: 10px;
+  display: inline-block;
+  position: relative;
+  transition: filter 0.25s ease;
+}
+
+/* Glow on hover (colour comes from --glow-color in footer.html) */
+.figurina-wrap:hover{
+  filter: drop-shadow(0 0 var(--glow-radius) var(--glow-color));
+}
+
+.figurina{
+  width: var(--figurina-size);
+  height: var(--figurina-size);
+  transition: transform 0.25s ease;
+
+  /* the picture */
+  background-image: var(--figurina-img);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  /* mask: the glow follows the outline of the picture */
+  -webkit-mask-image: var(--figurina-img);
+  mask-image: var(--figurina-img);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+/* Zoom on hover */
+.figurina-wrap:hover .figurina{
+  transform: scale(1.25);
+}
+
+/* Name bubble (text comes from data-bubble in footer.html) */
+.figurina-wrap::after{
+  content: attr(data-bubble);
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -120%) scale(0.95);
+  padding: 4px 10px;
+  background: #ffffff;
+  color: #333333;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 2;
+}
+
+/* Little triangle under the bubble */
+.figurina-wrap::before{
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -35%);
+  border-width: 8px 8px 0 8px;
+  border-style: solid;
+  border-color: #ffffff transparent transparent transparent;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 3;
+}
+
+.figurina-wrap:hover::after,
+.figurina-wrap:hover::before{
+  opacity: 1;
+  transform: translate(-50%, -140%);
+}
+
+
+/* ---------- 6. CV page ---------- */
+/* The CV uses the full width of the window, which on a wide screen leaves
+   almost no margin. This keeps it to a comfortable width and centres it.
+   Make 1200px bigger/smaller to widen or narrow the page. */
+body.cv-page #quarto-content{
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+@media (max-width: 767.98px){
+  body.cv-page #quarto-content{
+    padding-inline: 0.75rem;
+  }
+}
+
+/* Section titles in the same purple as the PDF version of the CV
+   (the PDF colour is set in cv.qmd, look for "definecolor{accent}") */
+body.cv-page #quarto-document-content h1,
+body.cv-page #quarto-document-content h2,
+body.cv-page #quarto-document-content h3{
+  color: var(--accent);
+}
+
+/* A thin line under the main sections, like in the PDF */
+body.cv-page #quarto-document-content h2{
+  border-bottom: 1px solid var(--accent-soft);
+  padding-bottom: 0.2rem;
+}
+
+/* A little air between the items of a list */
+body.cv-page #quarto-document-content li{
+  margin-bottom: 0.35rem;
+}
+
+/* Each CV entry: title and description on the left, date on the right */
+.cvevent{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1.35em;
+}
+
+.cvevent-left{
+  flex: 1 1 66%;
+  min-width: 15rem;
+}
+
+/* the institution / level, under the title */
+.cvevent-where{
+  font-style: italic;
+  color: #4a4a4a;
+}
+
+/* the date (or, for skills, the level) */
+.cvevent-right{
+  flex: 0 0 auto;
+  text-align: right;
+  font-size: 0.9em;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* the bullet points under an entry */
+.cvevent-left ul{
+  margin: 0.4rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.cvevent-left li{
+  margin-bottom: 0.2rem;
+}
+
+.cvevent-left li::marker{
+  color: var(--accent-soft);
+}

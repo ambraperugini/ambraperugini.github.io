@@ -1,0 +1,41 @@
+# _brand.yml — the COLOURS and FONTS of the whole website
+# (layout details, spacing and shapes are in styles.css)
+
+color:
+  palette:
+    magenta: "#bbb0d2"       # main colour: top bar, links, buttons
+    magenta-dark: "#bbb0f2"  # links when the mouse is over them
+    text: "#333333"          # normal text
+    white: "#ffffff"
+    offwhite: "#fdfcfb"      # a softer, slightly warm white
+
+  # Page background. Use "white" for a clean white page,
+  # or "offwhite" for a softer, less bright one.
+  background: white
+  foreground: text
+  primary: magenta
+
+# Fonts: any font from https://fonts.google.com works.
+# To change it, replace "Libre Franklin" in the three places below.
+typography:
+  fonts:
+    - family: Libre Franklin
+      source: google
+      weight: [400, 500, 600, 700]
+      style: [normal, italic]
+  base: Libre Franklin
+  headings:
+    family: Libre Franklin
+    weight: 600
+
+defaults:
+  bootstrap:
+    defaults:
+      # Top bar (navbar): background colour and text colour
+      navbar-bg: "#bbb0d2"
+      navbar-fg: "#ffffff"
+      navbar-hl: "#ffffff"
+
+      # Links: a darker lilac than the bar, so they are easy to read on white
+      link-color: "#6b5b9a"
+      link-hover-color: "#4f4180"

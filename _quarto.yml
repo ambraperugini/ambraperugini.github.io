@@ -1,0 +1,60 @@
+# _brand.yml (colours + fonts, e.g. the lilac top bar) needs Quarto 1.6 or
+# newer: older versions ignore it silently and the bar comes out grey.
+quarto-required: ">= 1.6.0"
+
+project:
+  type: website
+  output-dir: docs
+  # Only the images the site uses are published (footer.html loads the
+  # Rangers from CSS, so Quarto cannot find them by itself).
+  resources:
+    - img/Iris.png
+    - img/psicostat.png
+    - img/power-rangers/black.png
+    - img/power-rangers/lilac.png
+    - img/power-rangers/red.png
+    - img/power-rangers/green.png
+    - img/power-rangers/moves-power-lilac.webp
+website:
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - text: "home"
+        href: index.qmd
+      - text: "cv"
+        href: cv.qmd
+      - text: "contact"
+        href: contact.qmd
+    # Right side: just the icons, shown before the search lens.
+    # Remove "text:" from an item to show only its symbol.
+    right:
+      - icon: github
+        href: https://github.com/ambraperugini
+        target: _blank
+        aria-label: "GitHub"
+      - icon: file-text
+        href: https://www.researchgate.net/profile/Ambra-Perugini
+        target: _blank
+        aria-label: "ResearchGate"
+      # The ORCID symbol is drawn by styles.css (search for "orcid"),
+      # the icon named here is only a fallback.
+      - icon: person-circle
+        href: https://orcid.org/0009-0001-4661-8063
+        target: _blank
+        aria-label: "ORCID"
+format:
+  html:
+    # default = clean base theme; brand = colours + fonts from _brand.yml
+    # (theme names must be lowercase)
+    theme: [default, brand]
+    fontsize: 1.1em      # text size: make bigger/smaller here
+    linestretch: 1.6     # space between lines
+    css: styles.css
+    toc: true
+    smooth-scroll: true
+    include-in-header:
+       text: |
+         <link rel="shortcut icon" href="img/Iris.png"/>
+         <meta name="google-site-verification" content="Iier_KnAUnnOvH-tUDRqSenivLnqlFEG0mH-9FH1jdg" />
