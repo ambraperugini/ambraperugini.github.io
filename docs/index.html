@@ -169,9 +169,9 @@ ul.task-list li input[type="checkbox"] {
 
 <!-- Self-contained Rangers: include this file after the home page body and copy
      img/power-rangers/ + img/psicostat.png, keeping their relative paths.
-     The six-frame hover sequence is in img/power-rangers/moves-power-clean.webp
-     (the lilac Ranger uses moves-power-lilac.webp, set with --ranger-sheet).
-     Set data-move on each figurina-wrap: leap, twirl, strike or kick. -->
+     The six-frame hover sequence is in img/power-rangers/moves-power-lilac.webp
+     (one row per Ranger: black, purple, lilac, red, green).
+     Set data-move on each figurina-wrap: leap, twirl, twirl-lilac, strike or kick. -->
 <!-- CSS STYLE -->
 
 <style>
@@ -242,14 +242,17 @@ ul.task-list li input[type="checkbox"] {
   .figurina-wrap[data-move]:is(:hover, :focus-within)::before {
     top: calc(var(--figurina-size) * -.2);
   }
-  .figurina-wrap[data-move="twirl"] { --ranger-row: 33.333333%; }
-  .figurina-wrap[data-move="strike"] { --ranger-row: 66.666667%; }
+  /* one row of moves-power-lilac.webp per Ranger:
+     black, purple, lilac, red, green */
+  .figurina-wrap[data-move="twirl"] { --ranger-row: 25%; }
+  .figurina-wrap[data-move="twirl-lilac"] { --ranger-row: 50%; }
+  .figurina-wrap[data-move="strike"] { --ranger-row: 75%; }
   .figurina-wrap[data-move="kick"] { --ranger-row: 100%; }
 
   @media (prefers-reduced-motion: no-preference) {
     .figurina-wrap[data-move].ranger-ready:is(:hover, :focus-within) .figurina {
-      background-image: var(--ranger-sheet, url('img/power-rangers/moves-power-clean.webp'));
-      background-size: 600% 400%;
+      background-image: url('img/power-rangers/moves-power-lilac.webp');
+      background-size: 600% 500%;
       background-position: 0% var(--ranger-row);
       transform-origin: 50% 65.806452%;
       transform: scale(var(--ranger-zoom));
@@ -492,8 +495,7 @@ body.modal-open {
   </div>
 
   <div class="figurina-wrap" style="--figurina-img: url('img/power-rangers/lilac.png');
-              --glow-color: rgba(160, 130, 220, 0.95);
-              --ranger-sheet: url('img/power-rangers/moves-power-lilac.webp');" data-bubble="Ambra Perugini" data-move="twirl">
+              --glow-color: rgba(160, 130, 220, 0.95);" data-bubble="Ambra Perugini" data-move="twirl-lilac">
     <a href="https://github.com/ambraperugini" target="_blank" aria-label="Ambra Perugini"><div class="figurina"></div></a>
   </div>
 
@@ -532,8 +534,7 @@ body.modal-open {
   </div>
 
   <div class="figurina-wrap" style="--figurina-img: url('img/power-rangers/lilac.png');
-              --glow-color: rgba(160, 130, 220, 0.95);
-              --ranger-sheet: url('img/power-rangers/moves-power-lilac.webp');" data-bubble="Ambra Perugini" data-move="twirl">
+              --glow-color: rgba(160, 130, 220, 0.95);" data-bubble="Ambra Perugini" data-move="twirl-lilac">
     <a href="https://github.com/ambraperugini" target="_blank" aria-label="Ambra Perugini"><div class="figurina"></div></a>
   </div>
 
@@ -570,8 +571,7 @@ body.modal-open {
 <script>
   // Keep the original PNG visible until the entire sprite sheet is available.
   (function () {
-    const sources = ['img/power-rangers/moves-power-clean.webp',
-                     'img/power-rangers/moves-power-lilac.webp'];
+    const sources = ['img/power-rangers/moves-power-lilac.webp'];
     let loaded = 0;
     sources.forEach(function (src) {
       const sheet = new Image();

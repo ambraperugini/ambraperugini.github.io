@@ -15,7 +15,6 @@ project:
     - img/power-rangers/lilac.png
     - img/power-rangers/red.png
     - img/power-rangers/green.png
-    - img/power-rangers/moves-power-clean.webp
     - img/power-rangers/moves-power-lilac.webp
 website:
   search:
