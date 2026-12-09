@@ -4,7 +4,8 @@
 
 <!-- Self-contained Rangers: include this file after the home page body and copy
      img/power-rangers/ + img/psicostat.png, keeping their relative paths.
-     The six-frame hover sequence is in img/power-rangers/moves-power-lilac.webp.
+     The six-frame hover sequence is in img/power-rangers/moves-power-clean.webp
+     (the lilac Ranger uses moves-power-lilac.webp, set with --ranger-sheet).
      Set data-move on each figurina-wrap: leap, twirl, strike or kick. -->
 <!-- CSS STYLE -->
 
@@ -82,7 +83,7 @@
 
   @media (prefers-reduced-motion: no-preference) {
     .figurina-wrap[data-move].ranger-ready:is(:hover, :focus-within) .figurina {
-      background-image: url('img/power-rangers/moves-power-lilac.webp');
+      background-image: var(--ranger-sheet, url('img/power-rangers/moves-power-clean.webp'));
       background-size: 600% 400%;
       background-position: 0% var(--ranger-row);
       transform-origin: 50% 65.806452%;
@@ -323,8 +324,16 @@ body.modal-open {
   </div>
 
   <div class="figurina-wrap"
+       style="--figurina-img: url('img/power-rangers/purple.png');
+              --glow-color: rgba(200, 0, 255, 0.95);"
+       data-bubble="Margherita Calderan" data-move="twirl">
+    <a href="https://mar-cald.github.io/" target="_blank" aria-label="Margherita Calderan"><div class="figurina"></div></a>
+  </div>
+
+  <div class="figurina-wrap"
        style="--figurina-img: url('img/power-rangers/lilac.png');
-              --glow-color: rgba(160, 130, 220, 0.95);"
+              --glow-color: rgba(160, 130, 220, 0.95);
+              --ranger-sheet: url('img/power-rangers/moves-power-lilac.webp');"
        data-bubble="Ambra Perugini" data-move="twirl">
     <a href="https://github.com/ambraperugini" target="_blank" aria-label="Ambra Perugini"><div class="figurina"></div></a>
   </div>
@@ -365,8 +374,16 @@ body.modal-open {
   </div>
 
   <div class="figurina-wrap"
+       style="--figurina-img: url('img/power-rangers/purple.png');
+              --glow-color: rgba(200, 0, 255, 0.95);"
+       data-bubble="Margherita Calderan" data-move="twirl">
+    <a href="https://mar-cald.github.io/" target="_blank" aria-label="Margherita Calderan"><div class="figurina"></div></a>
+  </div>
+
+  <div class="figurina-wrap"
        style="--figurina-img: url('img/power-rangers/lilac.png');
-              --glow-color: rgba(160, 130, 220, 0.95);"
+              --glow-color: rgba(160, 130, 220, 0.95);
+              --ranger-sheet: url('img/power-rangers/moves-power-lilac.webp');"
        data-bubble="Ambra Perugini" data-move="twirl">
     <a href="https://github.com/ambraperugini" target="_blank" aria-label="Ambra Perugini"><div class="figurina"></div></a>
   </div>
@@ -411,13 +428,19 @@ body.modal-open {
 <script>
   // Keep the original PNG visible until the entire sprite sheet is available.
   (function () {
-    const sheet = new Image();
-    sheet.onload = function () {
-      document.querySelectorAll('.figurina-wrap[data-move]').forEach(function (figure) {
-        figure.classList.add('ranger-ready');
-      });
-    };
-    sheet.src = 'img/power-rangers/moves-power-lilac.webp';
+    const sources = ['img/power-rangers/moves-power-clean.webp',
+                     'img/power-rangers/moves-power-lilac.webp'];
+    let loaded = 0;
+    sources.forEach(function (src) {
+      const sheet = new Image();
+      sheet.onload = function () {
+        if (++loaded < sources.length) return;
+        document.querySelectorAll('.figurina-wrap[data-move]').forEach(function (figure) {
+          figure.classList.add('ranger-ready');
+        });
+      };
+      sheet.src = src;
+    });
   })();
 
   /* Explosive halo (DISABLED, kept for later): uncomment to restore,

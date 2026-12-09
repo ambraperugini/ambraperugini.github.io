@@ -37,8 +37,9 @@ format:
         % ---------- Colours (easy to edit) ----------
         \usepackage{xcolor}
         % Accent colour for headings and links.
-        % It is the same purple as the website (see _brand.yml and styles.css).
-        \definecolor{accent}{HTML}{6E0748}
+        % It is the same darker lilac as the website links and CV headings
+        % (see _brand.yml and --accent-dark in styles.css).
+        \definecolor{accent}{HTML}{6B5B9A}
         \definecolor{cvgrey}{HTML}{6C757D}   % dates and other small print
 
         % ---------- Long web addresses break tidily instead of overflowing ----------

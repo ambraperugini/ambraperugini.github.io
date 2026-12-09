@@ -20,6 +20,7 @@
 /* Variables: define a value once, use it everywhere with var(--name) */
 :root{
   --accent: #bbb0d2;                     /* same lilac as _brand.yml */
+  --accent-dark: #6b5b9a;                /* darker lilac, readable as text (same as links) */
   --accent-soft: rgba(187, 176, 210, 0.45); /* light version, for lines/borders */
   --muted: #6c757d;                     /* grey for secondary text */
 
@@ -318,7 +319,7 @@ body.cv-page #quarto-content{
 body.cv-page #quarto-document-content h1,
 body.cv-page #quarto-document-content h2,
 body.cv-page #quarto-document-content h3{
-  color: var(--accent);
+  color: var(--accent-dark);
 }
 
 /* A thin line under the main sections, like in the PDF */
