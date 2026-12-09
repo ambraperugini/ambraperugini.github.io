@@ -89,6 +89,9 @@
       background-image: url('img/power-rangers/moves-power-lilac.webp?v=3');
       background-size: 600% 500%;
       background-position: 0% var(--ranger-row);
+      /* styles.css masks .figurina with the static PNG: drop it, or moves get clipped */
+      -webkit-mask-image: none;
+      mask-image: none;
       transform-origin: 50% 65.806452%;
       transform: scale(var(--ranger-zoom));
       animation: ranger-frames 1s steps(1, end) infinite;
