@@ -5,5 +5,4 @@ toc: false
 
 ### Email address
 
-
-Institutional: <ambra.perugini@phd.unipd.it>
+<ambra.perugini@phd.unipd.it>
