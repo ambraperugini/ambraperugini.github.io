@@ -1,0 +1,35 @@
+---
+title: "Teaching"
+toc: false
+body-classes: cv-page   # same purple headings and spacing as the CV
+execute:
+  echo: false
+  output: asis
+  message: false
+  warning: false
+---
+
+```{r}
+#| include: false
+# The list of courses comes from data/events.csv (section "teaching"),
+# the same rows shown in the CV.
+source("_cv-helpers.R")
+```
+
+## Course materials
+
+- **R Markdown and Quarto (ARCA course, University of Padova)**<br>
+  Reproducible analyses, presentations and reports in a single file.<br>
+  [Course website](https://ambraperugini.github.io/Quarto_ARCA/){target="_blank"} ·
+  [GitHub repository](https://github.com/ambraperugini/Quarto_ARCA){target="_blank"}
+
+- **Quarto: Write, Code, Reproduce (Paul Meehl Graduate School, TU Eindhoven)**<br>
+  Workshop on dynamic, reproducible reports in html, pdf and revealjs.<br>
+  [Workshop website](https://ambraperugini.github.io/Workshop_Quarto/){target="_blank"} ·
+  [GitHub repository](https://github.com/ambraperugini/Workshop_Quarto){target="_blank"}
+
+## Courses
+
+```{r}
+cv_events("teaching")
+```

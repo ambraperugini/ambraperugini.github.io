@@ -1,0 +1,35 @@
+---
+title: "Presentations"
+toc: false
+body-classes: cv-page   # same purple headings and spacing as the CV
+---
+
+Slides from my talks and posters at national and international conferences.
+All of them are also collected on my
+[presentations page](https://ambraperugini.github.io/presentations/){target="_blank"},
+and the source files are on
+[GitHub](https://github.com/ambraperugini/presentations){target="_blank"}.
+
+### 2026
+
+- [Being FAIR: Advancing Scientific Practice in Experimental Psychology](https://ambraperugini.github.io/presentations/slides/AIP_Sper_2026/AIP_Sper_2026.html){target="_blank"}<br>*AIP Sperimentale*, Venice (Italy)
+- [Overlapping: an application of permutation test to the Overlapping Index](https://ambraperugini.github.io/presentations/slides/Psychoco_2026/Psychoco_2026_Ambra_Perugini.html){target="_blank"}<br>*Psychoco 2026*
+- [Do Outdoor Green Educational Activities Make a Difference for Teachers? A Re-Analysis through Data Visualization and the Overlapping Index](https://ambraperugini.github.io/presentations/slides/CEP_2026/CEP_2026.html){target="_blank"}<br>*CEP 2026*
+
+### 2025
+
+- [Is my meta-analysis useless? Assessment of cumulative research through critical effect size values](https://ambraperugini.github.io/presentations/slides/PMGS_2025/PMGS_2025.html){target="_blank"}<br>*Paul Meehl Graduate School Conference*, Eindhoven (the Netherlands)
+- [Setup for a Methodological Review Board in Psychology at University of Padova](https://ambraperugini.github.io/presentations/slides/PYMS_2025/PYMS_2025.html){target="_blank"}<br>*PYMS symposium*, Tilburg (the Netherlands)
+- [Do the areas overlap? An implementation of the Permutation Test on the Overlapping Index](https://ambraperugini.github.io/presentations/slides/CSA_2025/Perugini_CSA_2025.html){target="_blank"}<br>*Cognitive Science Arena*, Brixen (Italy)
+- [Valutazione dell'Indice di Overlapping (η) tramite Simulazione: Un Confronto con gli Effect Size Tradizionali](https://ambraperugini.github.io/presentations/slides/AIP_2025/Perugini_AIP_2025.html){target="_blank"}<br>*AIP 2025*
+- [Progetto Open Science in Psicologia: Verso un Methodological Review Board Italiano](https://ambraperugini.github.io/presentations/slides/Research_Integrity/Poster_Ambra_Perugini.pdf){target="_blank"} (poster, PDF)<br>*1st National Congress on Research Integrity*, Rome (Italy)
+
+### 2024
+
+- [The importance of reporting and interpreting critical effect sizes](https://ambraperugini.github.io/presentations/slides/Meta-Rep/Perugini_MetaRep.html){target="_blank"}<br>*Meta-Rep*, Munich (Germany)
+- [Is that a cluster? A practical guide on how to avoid Type I and Type II error](https://ambraperugini.github.io/presentations/slides/AIP_Sper_2024/AIP_Sper_2024.html){target="_blank"}<br>*AIP Sperimentale*, Noto (Italy)
+- [Critical effect size values and why to report them](https://ambraperugini.github.io/presentations/slides/AIP_Svil_2024/AIP_Svil_2024.html){target="_blank"}<br>*AIP Sviluppo*, Cagliari (Italy)
+
+### Workshops
+
+- [The FAIR Guiding Principles for scientific data management and stewardship](https://ambraperugini.github.io/presentations/slides/workshop_FAIR/workshop_FAIR.html){target="_blank"}

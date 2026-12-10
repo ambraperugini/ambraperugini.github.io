@@ -1,5 +1,61 @@
 [
   {
+    "objectID": "presentations.html",
+    "href": "presentations.html",
+    "title": "Presentations",
+    "section": "",
+    "text": "Slides from my talks and posters at national and international conferences. All of them are also collected on my presentations page, and the source files are on GitHub.\n\n2026\n\nBeing FAIR: Advancing Scientific Practice in Experimental PsychologyAIP Sperimentale, Venice (Italy)\nOverlapping: an application of permutation test to the Overlapping IndexPsychoco 2026\nDo Outdoor Green Educational Activities Make a Difference for Teachers? A Re-Analysis through Data Visualization and the Overlapping IndexCEP 2026\n\n\n\n2025\n\nIs my meta-analysis useless? Assessment of cumulative research through critical effect size valuesPaul Meehl Graduate School Conference, Eindhoven (the Netherlands)\nSetup for a Methodological Review Board in Psychology at University of PadovaPYMS symposium, Tilburg (the Netherlands)\nDo the areas overlap? An implementation of the Permutation Test on the Overlapping IndexCognitive Science Arena, Brixen (Italy)\nValutazione dell’Indice di Overlapping (η) tramite Simulazione: Un Confronto con gli Effect Size TradizionaliAIP 2025\nProgetto Open Science in Psicologia: Verso un Methodological Review Board Italiano (poster, PDF)1st National Congress on Research Integrity, Rome (Italy)\n\n\n\n2024\n\nThe importance of reporting and interpreting critical effect sizesMeta-Rep, Munich (Germany)\nIs that a cluster? A practical guide on how to avoid Type I and Type II errorAIP Sperimentale, Noto (Italy)\nCritical effect size values and why to report themAIP Sviluppo, Cagliari (Italy)\n\n\n\nWorkshops\n\nThe FAIR Guiding Principles for scientific data management and stewardship"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Calignano, G., Perugini, A., & Pastore, M. (2026). How Robust is the Overlapping Index \\(\\eta\\)? Kernel and Bandwidth Choices in Simulation and Real Data. Measurement: Interdisciplinary Research and Perspectives, 1-14. doi:10.1080/15366367.2026.2704202.\nPerugini, A., Calignano, G., & Pastore, M. (2026). Not normal: a simulation study comparing effect sizes for skewed psychological data. Frontiers in Psychology, 17, 1771029. doi:10.3389/fpsyg.2026.1771029. Corresponding author.\nCalignano, G., Perugini, A., Nucci, M., Finos, L., & Pastore, M. (2026). How do my distributions differ? Significance testing for the overlapping index using permutation tests. Psychonomic Bulletin & Review, 33(6), 189. doi:10.3758/s13423-026-02946-z. Co-first and corresponding author.\nPerugini, A., Gambarota, F., Toffalini, E., Lakens, D., Pastore, M., Finos, L., … & Altoè, G. (2025). The Benefits of Reporting Critical-Effect-Size Values. Advances in Methods and Practices in Psychological Science, 8(2), 25152459251335298. doi:10.1177/25152459251335298. First author.\nGiofrè, D., Toffalini, E., Perugini, A., Espostito, L., Amoretti, G., & Geary, D. C. (2024). Sex differences in cognition: A meta-analysis of variance ratios in the Wechsler Intelligence Scales for Children. Personality and Individual Differences, 229, 112776. doi:10.1016/j.paid.2024.112776.\nToffalini, E., Gambarota, F., Perugini, A., Girardi, P., Tobia, V., Altoè, G., … & Feraco, T. (2024). Clusters that are not there: An R tutorial and a Shiny app to quantify a priori inferential risks when using clustering methods. International Journal of Psychology, 59(6), 1183-1198. doi:10.1002/ijop.13246.\nPerugini, A., Fontanillas, P., Gordon, S. D., Fisher, S. E., Martin, N. G., Bates, T. C., & Luciano, M. (2024). Dyslexia Polygenic Scores Show Heightened Prediction of Verbal Working Memory and Arithmetic. Scientific Studies of Reading, 1-15. doi:10.1080/10888438.2024.2365697. First author."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "",
+    "section": "",
+    "text": "Email address\nambra.perugini@phd.unipd.it"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "R Markdown and Quarto (ARCA course, University of Padova) Reproducible analyses, presentations and reports in a single file. Course website · GitHub repository\nQuarto: Write, Code, Reproduce (Paul Meehl Graduate School, TU Eindhoven) Workshop on dynamic, reproducible reports in html, pdf and revealjs. Workshop website · GitHub repository"
+  },
+  {
+    "objectID": "teaching.html#course-materials",
+    "href": "teaching.html#course-materials",
+    "title": "Teaching",
+    "section": "",
+    "text": "R Markdown and Quarto (ARCA course, University of Padova) Reproducible analyses, presentations and reports in a single file. Course website · GitHub repository\nQuarto: Write, Code, Reproduce (Paul Meehl Graduate School, TU Eindhoven) Workshop on dynamic, reproducible reports in html, pdf and revealjs. Workshop website · GitHub repository"
+  },
+  {
+    "objectID": "teaching.html#courses",
+    "href": "teaching.html#courses",
+    "title": "Teaching",
+    "section": "Courses",
+    "text": "Courses\n\n  \n    Quarto: Write, Code, Reproduce (8 hours)\n    Paul Meehl Graduate School, Eindhoven University of Technology, the Netherlands\n    \n      Workshop on scientific writing, reproducible research, and academic presentations using Quarto.\n      Instructor: workshop design and delivery.\n    \n  \n  2025\n\n\n\n  \n    R Markdown: Reproducible Analysis, Presentations, Reports and More in a Single Elegant File (20 hours)\n    Department of Developmental and Social Psychology, University of Padova, Italy\n    \n      ARCA course on creating reproducible and dynamic documents using RStudio, Quarto, and R Markdown.\n      Instructor: course design and delivery of lectures and practical activities.\n    \n  \n  2024 - 2026\n\n\n\n  \n    Psychology of Personality and Individual Differences (15 hours)\n    Department of Developmental and Social Psychology, University of Padova, Italy\n    \n      Bachelor's Degree in Developmental, Personality and Interpersonal Relationships Psychology.\n      Teaching assistant: student tutoring and management of the course Moodle page.\n    \n  \n  2025 - 2026\n\n\n\n  \n    Data Analysis in Developmental Psychology (20 hours)\n    Department of Developmental and Social Psychology, University of Padova, Italy\n    \n      Master's Degree in Developmental and Educational Psychology.\n      Teaching assistant: delivery of practical activities on statistical analysis using R.\n    \n  \n  2024 - 2025\n\n\n\n  \n    General Psychology (15 hours)\n    Department of Developmental and Social Psychology, University of Padova, Italy\n    \n      Bachelor's Degree in Techniques and Methods in Psychological Science.\n      Teaching assistant: reviewing and providing feedback on students' assignments.\n    \n  \n  2023 - 2024\n\n\n\n  \n    Psychological Testing (20 hours)\n    Department of Developmental and Social Psychology, University of Padova, Italy\n    \n      Teaching assistant: practical teaching activities in the R laboratory for psychological statistics.\n    \n  \n  2023 - 2024\n\n\n\n  \n    Co-supervision of 1 master's thesis"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "",
+    "section": "",
+    "text": "I am a third-year Ph.D. student in Psychological Sciences at the University of Padova, Italy, supervised by Prof. Massimiliano Pastore.\nMy research focuses on effect sizes, design analysis and meta-research. In particular, I study the relation between sample size and critical values, to give researchers practical tools and clear benchmarks for planning their studies. I also work on the overlapping index and on best practices for handling skewed psychological data, mostly in R, within both the Frequentist and the Bayesian framework.\nI am a Core Team member of Psicostat, an interdisciplinary research group working at the intersection of psychology and statistics, and a member of the Memory and Learning Lab."
+  },
+  {
+    "objectID": "index.html#ambra-perugini",
+    "href": "index.html#ambra-perugini",
+    "title": "",
+    "section": "",
+    "text": "I am a third-year Ph.D. student in Psychological Sciences at the University of Padova, Italy, supervised by Prof. Massimiliano Pastore.\nMy research focuses on effect sizes, design analysis and meta-research. In particular, I study the relation between sample size and critical values, to give researchers practical tools and clear benchmarks for planning their studies. I also work on the overlapping index and on best practices for handling skewed psychological data, mostly in R, within both the Frequentist and the Bayesian framework.\nI am a Core Team member of Psicostat, an interdisciplinary research group working at the intersection of psychology and statistics, and a member of the Memory and Learning Lab."
+  },
+  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "",
@@ -103,26 +159,5 @@
     "title": "",
     "section": "Skills",
     "text": "Skills\n\nSoftware: R, LaTeX, Microsoft Office Suite.\nEnglish: IELTS (overall score: 7)."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "",
-    "section": "",
-    "text": "Email address\nambra.perugini@phd.unipd.it"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "",
-    "section": "",
-    "text": "I am a third-year Ph.D. student in Psychological Sciences at the University of Padova, Italy, supervised by Prof. Massimiliano Pastore.\nMy research focuses on effect sizes, design analysis and meta-research. In particular, I study the relation between sample size and critical values, to give researchers practical tools and clear benchmarks for planning their studies. I also work on the overlapping index and on best practices for handling skewed psychological data, mostly in R, within both the Frequentist and the Bayesian framework.\nI am a Core Team member of Psicostat, an interdisciplinary research group working at the intersection of psychology and statistics, and a member of the Memory and Learning Lab."
-  },
-  {
-    "objectID": "index.html#ambra-perugini",
-    "href": "index.html#ambra-perugini",
-    "title": "",
-    "section": "",
-    "text": "I am a third-year Ph.D. student in Psychological Sciences at the University of Padova, Italy, supervised by Prof. Massimiliano Pastore.\nMy research focuses on effect sizes, design analysis and meta-research. In particular, I study the relation between sample size and critical values, to give researchers practical tools and clear benchmarks for planning their studies. I also work on the overlapping index and on best practices for handling skewed psychological data, mostly in R, within both the Frequentist and the Bayesian framework.\nI am a Core Team member of Psicostat, an interdisciplinary research group working at the intersection of psychology and statistics, and a member of the Memory and Learning Lab."
   }
 ]

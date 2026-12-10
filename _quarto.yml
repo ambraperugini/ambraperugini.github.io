@@ -26,6 +26,12 @@ website:
         href: index.qmd
       - text: "cv"
         href: cv.qmd
+      - text: "publications"
+        href: publications.qmd
+      - text: "presentations"
+        href: presentations.qmd
+      - text: "teaching"
+        href: teaching.qmd
       - text: "contact"
         href: contact.qmd
     # Right side: just the icons, shown before the search lens.

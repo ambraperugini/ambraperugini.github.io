@@ -1,0 +1,21 @@
+---
+title: "Publications"
+toc: false
+body-classes: cv-page   # same purple headings and spacing as the CV
+execute:
+  echo: false
+  output: asis
+  message: false
+  warning: false
+---
+
+```{r}
+#| include: false
+# The list comes from data/publications.csv, the same file used by the CV:
+# add a paper there and it appears on both pages (see data/README.md).
+source("_cv-helpers.R")
+```
+
+```{r}
+cv_publications("Published")
+```
